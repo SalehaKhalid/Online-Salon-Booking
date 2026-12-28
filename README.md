@@ -29,5 +29,5 @@ This project focuses on frontend development, UI/UX design, and JavaScript funct
 **Saleha Khalid**
 
 - GitHub: https://github.com/SalehaKhalid
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/saleha-khalid-b7a837326)
+- LinkedIn: https://lnkd.in/p/drV4kSzQ
 
